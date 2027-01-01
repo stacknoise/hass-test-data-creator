@@ -1,2 +1,4 @@
 # Pinned to the minimum supported Home Assistant version (hacs.json: 2026.9.0).
 pytest-homeassistant-custom-component==0.13.363
+# Bluetooth stack as resolved when CI last passed; habluetooth 10 dropped recover_adapter, which the HA test plugin patches.
+habluetooth==7.3.0
